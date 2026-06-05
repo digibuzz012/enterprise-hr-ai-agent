@@ -6,7 +6,7 @@ and answers employee questions autonomously using RAG and LangGraph.
 Built by **SystemAI Labs**
 
 ## 🎥 Demo
-[Add your video link here]
+https://youtu.be/tVxX6p-xvE4
 
 ## ✨ Features
 - 📄 Reads and understands PDF policy documents
